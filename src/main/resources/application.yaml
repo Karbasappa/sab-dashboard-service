@@ -1,6 +1,6 @@
 spring:
   application:
-    name: dashboard
+    name: sab-dashboard-service
 
 server:
   port: 9001
